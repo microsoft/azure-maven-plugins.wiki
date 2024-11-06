@@ -28,6 +28,11 @@
         - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Config)
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Configuration-Details)
+- [Maven Plugin for Azure Container Apps](https://github.com/RuoyuWang-MS/azure-maven-plugins/wiki/Azure-Container-Apps)
+    - Quickstarts
+        - [Hello World](https://learn.microsoft.com/en-us/azure/container-apps/get-started?tabs=bash)
+    - Goals
+        - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Container-Apps:-Deploy)
 - Using in CI/CD
     - [Azure DevOps](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-Azure-DevOps)
     - [GitHub Actions](https://github.com/microsoft/azure-maven-plugins/wiki/CI-CD:-GitHub-Actions)
