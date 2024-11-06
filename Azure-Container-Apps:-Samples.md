@@ -1,5 +1,3 @@
-# Azure Container Apps Maven Plugin Samples
-
 Azure Container Apps Maven Plugin is intended to help you easily create and update Azure Container Apps.
 With this tooling, you could run the deploy jobs automatically with pre defined configuration.
 
