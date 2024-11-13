@@ -1,4 +1,4 @@
-## `azure-containerapps:deploy`
+## `azure-container-apps:deploy`
 - Deploy container image, Jar, or soruce code to an Azure Container Apps based on your configuration.<br>If the specified resource group, container app environment or container app don't exist, they will be created.
 - Configuration:
 
