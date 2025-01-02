@@ -30,6 +30,7 @@
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Spring-Apps:-Configuration-Details)
 - [Maven Plugin for Azure Container Apps](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Container-Apps)
     - Goals
+        - [Config](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Container-Apps:-Config)
         - [Deploy](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Container-Apps:-Deploy)
     - [Configuration Details](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Container-Apps:-Configuration-Details)
     - [Samples](https://github.com/microsoft/azure-maven-plugins/wiki/Azure-Container-Apps:-Samples)
