@@ -26,10 +26,8 @@
         <container>
           <type>image</type>
           <image>mcr.microsoft.com/k8se/quickstart:latest</image>
-		  <resources>
-		      <cpu>0.5</cpu>
-	              <memory>1Gi</memory>
-		  </resources>
+          <cpu>0.5</cpu>
+          <memory>1Gi</memory>
         </container>
       </containers>
     </configuration>
