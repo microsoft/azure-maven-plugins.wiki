@@ -10,6 +10,7 @@
     `<appEnvironment>` | true | The name of your Container App Environment. | 0.1.0+
     `<appName>` | true | The name of your Container App. | 0.1.0+
     `<registry>` | false | The the azure container resigry used to store the image. If not specified, will create one in your resource group | 0.1.0+
+    `<identity>` | false | The the identity resource id used to pull the image from container resigry. | 0.2.0+
     `<containers>` | true | The containers configuration of your Container App. | 0.1.0+
     `<ingress>` | false | The ingress type of your Container App. | 0.1.0+
     `<scale> `| false | The scale configuration of your Container App. | 0.1.0+
