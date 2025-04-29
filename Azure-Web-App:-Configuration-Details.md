@@ -10,6 +10,7 @@
 Supported Value | Description
 ---|---
 `Jbosseap 7` | Jboss EAP 7
+`Jbosseap 8` | Jboss EAP 8
 `Tomcat 8.5` | Tomcat 8.5 (Default)
 `Tomcat 9.0` | Tomcat 9.0
 `Tomcat 10.0` | Tomcat 10.0
