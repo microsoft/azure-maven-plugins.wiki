@@ -22,11 +22,11 @@ Supported Value | Description
 
 Supported Value | Description
 ---|---
-`Tomcat 7.0` | Tomcat 7.0
-`Tomcat 8.0` | Tomcat 8.0
 `Tomcat 8.5` | Tomcat 8.5 (Default)
 `Tomcat 9.0` | Tomcat 9.0
 `Tomcat 10.0` | Tomcat 10.0
+`Tomcat 10.1` | Tomcat 10.1
+`Tomcat 11.0` | Tomcat 11.0
 `Java SE` | Java SE 
 
 > Note: If the `<webcontainer>` is not configured, maven plugin will deploy your project to correspond Java SE runtime
