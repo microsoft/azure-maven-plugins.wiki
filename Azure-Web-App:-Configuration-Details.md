@@ -1,7 +1,6 @@
 ## `<javaVersion>`
 <b>The supported values for Web App are `Java 8`,`Java 11`,`Java 17`and `Java 21` .</b>
 
-> Note: Only `Java SE` and `Tomcat 10.0` is supported for `Java 17`
 
 ## `<webContainer>`
 
